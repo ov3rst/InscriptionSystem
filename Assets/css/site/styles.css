@@ -1,0 +1,27 @@
+/* input:user-valid,
+select:user-valid,
+textarea:user-valid {
+  border: 2px solid #5cd266;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border: 2px solid #b33b3b;
+} */
+
+.invalid {
+  border: 2px solid #b33b3b;
+}
+
+.valid {
+  border: 2px solid #5cd266;
+}
+
+/* input[type="date"]:not(:focus):not(:placeholder-shown):invalid {
+  border: 2px solid red;
+}
+
+input[type="date"]:not(:placeholder-shown):valid {
+  border: 2px solid green;
+} */
